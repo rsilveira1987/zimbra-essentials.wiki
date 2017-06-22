@@ -1,1 +1,1 @@
-## Welcome to the zmb wiki!
+## Welcome to the zimbra-essentials wiki!
